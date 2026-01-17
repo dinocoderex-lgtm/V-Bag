@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Luckiest+Guy&family=Story+Script&display=swap');
 
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
@@ -7,7 +8,7 @@
 
   color-scheme: light dark;
   color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  background: radial-gradient(circle at top center ,rgb(2, 39, 80),black);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -15,3 +16,17 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+body{
+  overflow: hidden;
+}
+.font-dancing {
+  font-family: "Dancing Script", cursive;
+}
+
+.font-luckiest {
+  font-family: "Luckiest Guy", cursive;
+}
+
+.font-story {
+  font-family: "Story Script", cursive;
+}
