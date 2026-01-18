@@ -1,20 +1,22 @@
-import { useState } from 'react'
-import './App.css'
+import { LogIn } from 'lucide-react'
 import Register from './Pages/Register'
-import { Routes, Route, } from 'react-router'
+import { Routes, Route } from 'react-router'
+import Login from './Pages/Login'
+import Home from './Pages/Home'
 
 function App() {
-
   return (
-    <>
-    <div className="flex h-193 w-379 relative -left-37 -top-8 p-5 m-0 justify-center items-center backdrop-blur-2xl bg-black/40">
-    <Routes>
-      <Route path='/' element={<Register />}/>
-    </Routes>
-
+    <div className="
+      min-h-screen flex justify-center items-center
+      lg:h-193 lg:w-379 lg:relative lg:-left-37 lg:-top-8
+      px-4
+    ">
+      <Routes>
+        <Route path="/" element={<Register />} />
+        <Route path='/login' element={<Login />} />
+        <Route path='/home' element={<Home />} />
+      </Routes>
     </div>
-   
-    </>
   )
 }
 
